@@ -13,6 +13,17 @@ const evidence = [
   "A designer who ships production code",
 ];
 
+const CALCULATOR_URL = "https://equitable.com/individuals/retirement-savings-plans/retirement-planning-calculator";
+
+const calculatorFeatures = [
+  { title: "One question at a time", body: "Four short steps replace a paragraph of blanks people had to decode up front." },
+  { title: "Visible progress", body: "A step tracker shows how little is left, so people keep going." },
+  { title: "Explains the why", body: "Each step says in plain language why it asks for that number." },
+  { title: "Guardrails, not dead ends", body: "IRS contribution limits are checked inline, with guidance instead of an error." },
+  { title: "A plan you can adjust", body: "Results show projected income against the goal, with sliders to close the gap." },
+  { title: "Works on a phone", body: "The same flow, one question per screen, at any size." },
+];
+
 const altamereFeatures = [
   { title: "No passwords for agents", body: "Your agent acts as itself, with a mandate you granted. It never signs in as you." },
   { title: "Risk-tiered requests", body: "A premium payment just completes. Moving money out waits for you." },
@@ -119,6 +130,42 @@ export default function Home() {
           {evidence.map((item) => (
             <p key={item}>{item}</p>
           ))}
+        </div>
+      </section>
+
+      <section className="page-section featured" aria-labelledby="calculator-heading">
+        <div className="content-wrap featured-grid featured-even">
+          <div>
+            <p className="eyebrow">Featured Project · Live on equitable.com</p>
+            <h2 id="calculator-heading" className="featured-title">Equitable Retirement Calculator</h2>
+            <p className="featured-lede">
+              Equitable&apos;s public retirement calculator opened with a madlib-style form: a paragraph of blanks that most visitors abandoned. I designed and built the front end of its replacement, four short questions that lead straight to a projection you can adjust.
+            </p>
+            <ul className="feature-list">
+              {calculatorFeatures.map((feature) => (
+                <li key={feature.title}>
+                  <h3>{feature.title}</h3>
+                  <p>{feature.body}</p>
+                </li>
+              ))}
+            </ul>
+            <div className="cta-row">
+              <a className="button button-primary" href={CALCULATOR_URL} target="_blank" rel="noopener noreferrer">
+                Try the Live Calculator <span className="sr-only">(opens in a new tab)</span>
+              </a>
+              <Link className="button button-secondary" href="/case-studies/equitable-retirement-calculator">
+                Case Study (Password)
+              </Link>
+            </div>
+          </div>
+          <div className="calc-shots">
+            <div className="calc-desktop">
+              <Image src="/case-studies/equitable-calculator/5-results.jpg" alt="Calculator results: a retirement goal planner with sliders beside a projected retirement income gauge" fill sizes="(max-width: 900px) 100vw, 560px" className="object-cover object-top" />
+            </div>
+            <div className="calc-phone">
+              <Image src="/case-studies/equitable-calculator/mobile.jpg" alt="The calculator's first step on a phone" fill sizes="160px" className="object-cover object-top" />
+            </div>
+          </div>
         </div>
       </section>
 
