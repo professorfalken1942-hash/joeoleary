@@ -65,6 +65,15 @@ const snowDayFeatures = [
   { title: "Plays anywhere", body: "Keyboard on a laptop, an on-screen stick on phones. Progress saves in the browser." },
 ];
 
+const blockBallFeatures = [
+  { title: "Real motion capture", body: "Players run, dribble, and shoot with retargeted motion capture, and their feet and hands adjust to stay planted and on the ball." },
+  { title: "Timing is the skill", body: "Release a jump shot in the green window. It narrows the farther out you are, and a defender\u2019s hand still counts." },
+  { title: "Five dunks", body: "Where you take off picks the dunk: two-hand jam, tomahawk, hammer, windmill, or a 360." },
+  { title: "City Tour", body: "Beat challengers and a championship team in Brooklyn, Chicago, Los Angeles, and Miami to unlock gear." },
+  { title: "Create your player", body: "Choose skin tone, hair, jersey, and shoes, and buy premium gear with prize money from wins. Add a selfie to play as yourself." },
+  { title: "Plays anywhere", body: "1v1 or 2v2 against three CPU levels. Touch controls on phones, keyboard on a laptop. Your career saves in the browser." },
+];
+
 type TrackLink = { label: string; href: string; external?: boolean };
 
 const tracks: { number: string; label: string; summary: string; links: TrackLink[] }[] = [
@@ -96,6 +105,7 @@ const tracks: { number: string; label: string; summary: string; links: TrackLink
       { label: "UIpen", href: "/case-studies/uipen" },
       { label: "Trootone", href: "/case-studies/trootone" },
       { label: "Snow Day", href: "https://snow-day-game.vercel.app", external: true },
+      { label: "Block Ball", href: "https://block-ball.vercel.app", external: true },
     ],
   },
 ];
@@ -305,6 +315,39 @@ export default function Home() {
             </div>
             <div className="game-inset">
               <Image src="/case-studies/snow-day/title.jpg" alt="Snow Day title screen: a snow-capped Snow Day logo over a house, a snowman, and a kid tossing a shovelful onto a pile" fill sizes="240px" className="object-cover" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="page-section featured featured-alt" aria-labelledby="block-ball-heading">
+        <div className="content-wrap featured-grid featured-reverse">
+          <div className="game-shots game-shots-right">
+            <div className="game-screen">
+              <Image src="/case-studies/block-ball/play.jpg" alt="Block Ball 2v2 on the Brooklyn rooftop at sunset: orange and blue players at center court, a backboard on the left, and the Manhattan skyline beyond the fence" fill sizes="(max-width: 900px) 100vw, 560px" className="object-cover" />
+            </div>
+            <div className="game-inset">
+              <Image src="/case-studies/block-ball/title.jpg" alt="Block Ball main menu: the Block Ball logo beside a player rising for a dunk, with 1v1, 2v2, Play Now, City Tour, and Shootaround buttons" fill sizes="240px" className="object-cover" />
+            </div>
+          </div>
+          <div>
+            <p className="eyebrow">Featured Project · 3D Browser Game</p>
+            <h2 id="block-ball-heading" className="featured-title">Block Ball</h2>
+            <p className="featured-lede">
+              A 3D rooftop basketball game for phones and desktops. Play 60-second games of 1v1 or 2v2 against the computer, from Brooklyn to Miami. I designed and built it in JavaScript with Three.js.
+            </p>
+            <ul className="feature-list">
+              {blockBallFeatures.map((feature) => (
+                <li key={feature.title}>
+                  <h3>{feature.title}</h3>
+                  <p>{feature.body}</p>
+                </li>
+              ))}
+            </ul>
+            <div className="cta-row">
+              <a className="button button-primary" href="https://block-ball.vercel.app" target="_blank" rel="noopener noreferrer">
+                Play Block Ball <span className="sr-only">(opens in a new tab)</span>
+              </a>
             </div>
           </div>
         </div>

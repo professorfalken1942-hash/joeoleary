@@ -145,6 +145,19 @@ const independentProjects: Project[] = [
     href: "https://snow-day-game.vercel.app",
     external: true,
   },
+  {
+    id: "11",
+    title: "Block Ball",
+    category: "Independent Game · Live",
+    year: "2026",
+    context: "A 3D rooftop basketball game for phones and desktops: 60-second 1v1 and 2v2 games against the computer, a four-city tour, and a player you design yourself.",
+    role: "Game designer and developer.",
+    constraint: "Independent product, not client or employer work.",
+    contribution: "Designed the shot timing, dunks, career and prize-money economy, and built the Three.js court, motion-capture animation, CPU opponents, and touch and keyboard controls.",
+    outcome: "Designed, built, and launched.",
+    href: "https://block-ball.vercel.app",
+    external: true,
+  },
 ];
 
 type Project = {

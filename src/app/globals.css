@@ -709,6 +709,11 @@ img {
   box-shadow: 0 10px 30px color-mix(in srgb, var(--dark-slate) 20%, transparent);
 }
 
+.game-shots-right .game-inset {
+  left: auto;
+  right: -0.75rem;
+}
+
 .dashboard-shots {
   position: relative;
   padding-bottom: 2.5rem;
@@ -882,6 +887,11 @@ img {
 
   .game-inset {
     left: 0;
+  }
+
+  .game-shots-right .game-inset {
+    left: auto;
+    right: 0;
   }
 
   .page-heading {
